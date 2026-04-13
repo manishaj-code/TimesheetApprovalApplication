@@ -1,0 +1,15 @@
+{
+  "streaks": {
+    "janaki sai rupa venigalla|american express corp.||225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c": {
+      "manual_approved_streak": 5
+    }
+  },
+  "last_template_by_identity": {
+    "janaki sai rupa venigalla|american express corp.|": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c"
+  },
+  "accepted_missing_fields_by_key": {
+    "janaki sai rupa venigalla|american express corp.||225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c": [
+      "vendor_name"
+    ]
+  }
+}

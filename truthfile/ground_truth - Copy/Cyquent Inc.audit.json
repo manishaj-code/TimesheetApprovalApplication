@@ -1,0 +1,230 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36\nProducer: Skia/PDF m143\nTitle: My Room | Digital.ai Agility\n--- END METADATA ---\n\nMy Room\nDec 29, 2025 - Jan 4, 2026\nMo 29 Tu 30 We 31 Th 1 Fr 2 Sa 3 Su 4 Sum To Do\nB-235661 - PI 25 Qtr 4 IP Sprint E&EOHEP Adhoc Requests 4.00 0.00 0.00 0.00 0.00 0.00 0.00 4.00 0.00\nTK-1051987 - PI25_Q4__IP_Sprint_E&E - OHEP 4.00 4.00\nB-235663 - PI 25 Qtr 4 IP E&E/OHEPSprint Work Orders 0.00 2.00 0.00 0.00 0.00 0.00 0.00 2.00 0.00\nTK-1051984 - CA-11826 and CA-11700 2.00 2.00\nB-235660 - PI 25 Qtr 4 IP Sprint 4E&E/OHEP Admin 2.00 1.00 3.00 0.00 0.00 0.00 0.00 6.00 0.00\nTK-1051982 - PI25_Q4__IP_Sprint_E&E - OHEP -(12/22-12/31) 2.00 1.00 3.00 6.00\nB-236007 - PI 25 Qtr 4 IP-SprintE&E/OHEP Automatic RedeterminationProcess and Adhoc Report-Analysis 2.00 5.00 5.00 0.00 0.00 0.00 0.00 12.00 0.00\nTK-1052002 - PI25_Q4__IP_Sprint_E&E - OHEP -Approach Document 2.00 5.00 5.00 12.00 0.00\nB-236321 - PI 26 Qtr 1 Sprint 1E&E/OHEP Admin 0.00 0.00 0.00 0.00 2.00 0.00 0.00 2.00 2.00\nTK-1055029 - PI 26_Q41_Sprint1_E&E- OHEP -(01/02-01/09) 2.00 2.00\nB-236715 - PI 26 Qtr 1 Sprint 1 E&EOHEP Automatic Redet Implementation/Approach Document 0.00 0.00 0.00 0.00 6.00 0.00 0.00 6.00 0.00\nTK-1055160 - PI 26_Q41_Sprint1_E&E- OHEP - Approach Document Redet -Auto Enrollment 6.00 6.00\nSaved: 12:48:26 PM 8.00 8.00 8.00 0.00 8.00 0.00 0.00 32.00 2.00\nMy Work My Dashboard Timesheet My Inbox Subscriptions Filters\nTimesheet\nApprovedby Vivek Chandroth on 1/6/2026 4:47:44 PM\nA d d  n e w  i t e m s  t o  T i m e s h e e t\n2.00\nE&E Release Train \n1/7/26, 12:48 PM My Room | Digital.ai Agility\nhttps://v1host.mdthink.maryland.gov/V1HostProd/Default.aspx?menu=MyRoomPage 1/1",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Vivek Chandroth",
+    "client_name": "Digital.ai",
+    "vendor_name": null,
+    "timesheet_type": "Weekly",
+    "start_date": "2025-12-29",
+    "end_date": "2026-01-04",
+    "total_hours": 32.0,
+    "timesheet_status": "Approved",
+    "approver_signature": "Vivek Chandroth",
+    "daily_entries": [
+      {
+        "project_name": "PI 25 Qtr 4 IP Sprint E&EOHEP Adhoc Requests",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 4.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "PI 25 Qtr 4 IP E&E/OHEPSprint Work Orders",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 2.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "PI 25 Qtr 4 IP Sprint 4E&E/OHEP Admin",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 2.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 1.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 3.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "PI 25 Qtr 4 IP-SprintE&E/OHEP Automatic RedeterminationProcess and Adhoc Report-Analysis",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 2.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 5.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 5.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "PI 26 Qtr 1 Sprint 1E&E/OHEP Admin",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 2.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "PI 26 Qtr 1 Sprint 1 E&EOHEP Automatic Redet Implementation/Approach Document",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 6.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

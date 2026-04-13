@@ -1,0 +1,64 @@
+{
+  "pipeline": "3 \u2014 Decision Engine",
+  "decision_id": "59a0379d-6651-4a48-b662-28f449fcdb8f",
+  "timestamp": "2026-04-09T11:21:50.291065",
+  "inputs": {
+    "p1_log": "p1_8e1fbb90-7bc7-4d98-aea8-200cb37f8977.json",
+    "p1_record_files": [
+      "templatedemo.csv"
+    ],
+    "p2_log": "p2_b36d8d1c-871c-4a4c-9a02-b06098d6b155.json",
+    "policy": {
+      "block_on_duplicate": true,
+      "trusted_template_enabled": true
+    },
+    "trusted": {
+      "identity_key": "janaki sai rupa venigalla|american express corp.|",
+      "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+      "manual_approved_streak": 0,
+      "same_template": false,
+      "same_employee_client": true,
+      "accepted_missing_fields": []
+    }
+  },
+  "decision": {
+    "decision": "MANUAL_REVIEW",
+    "approval_type": "MANUAL_REVIEW",
+    "manual_review_reasons": [
+      {
+        "field": "required_fields",
+        "reason_code": "REQUIRED_FIELDS_MISSING",
+        "message": "Missing required fields: vendor_name",
+        "severity": "CRITICAL"
+      },
+      {
+        "field": "pipeline1",
+        "reason_code": "PIPELINE1_MANUAL_REVIEW",
+        "message": "Pipeline 1 manual review reasons: vendor_name",
+        "severity": "CRITICAL"
+      }
+    ],
+    "summary": "Routed to manual review due to blocking issues.",
+    "audit": {
+      "required_fields_missing": [
+        "vendor_name"
+      ],
+      "comparison_result": "MATCH",
+      "blocking_quality_flags": [],
+      "quality_flags_observed": [],
+      "duplicate_detected": false,
+      "critical_issues": [
+        {
+          "code": "REQUIRED_FIELDS_MISSING",
+          "message": "Missing required fields: vendor_name"
+        },
+        {
+          "code": "PIPELINE1_MANUAL_REVIEW",
+          "message": "Pipeline 1 flagged this submission for manual review."
+        }
+      ],
+      "non_critical_issues": []
+    }
+  },
+  "log_file": "p3_59a0379d-6651-4a48-b662-28f449fcdb8f.json"
+}

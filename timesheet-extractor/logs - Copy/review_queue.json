@@ -1,0 +1,452 @@
+{
+  "updated_at": "2026-04-09T11:26:42.082933",
+  "items": {
+    "59a0379d-6651-4a48-b662-28f449fcdb8f": {
+      "decision_id": "59a0379d-6651-4a48-b662-28f449fcdb8f",
+      "p3_log": "p3_59a0379d-6651-4a48-b662-28f449fcdb8f.json",
+      "created_at": "2026-04-09T11:21:50.291065",
+      "final_decision": "MANUAL_REVIEW",
+      "approval_type": "MANUAL_REVIEW",
+      "summary": "Routed to manual review due to blocking issues.",
+      "manual_review_reasons": [
+        {
+          "field": "required_fields",
+          "reason_code": "REQUIRED_FIELDS_MISSING",
+          "message": "Missing required fields: vendor_name",
+          "severity": "CRITICAL"
+        },
+        {
+          "field": "pipeline1",
+          "reason_code": "PIPELINE1_MANUAL_REVIEW",
+          "message": "Pipeline 1 manual review reasons: vendor_name",
+          "severity": "CRITICAL"
+        }
+      ],
+      "decision_audit": {
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "comparison_result": "MATCH",
+        "blocking_quality_flags": [],
+        "quality_flags_observed": [],
+        "duplicate_detected": false,
+        "critical_issues": [
+          {
+            "code": "REQUIRED_FIELDS_MISSING",
+            "message": "Missing required fields: vendor_name"
+          },
+          {
+            "code": "PIPELINE1_MANUAL_REVIEW",
+            "message": "Pipeline 1 flagged this submission for manual review."
+          }
+        ],
+        "non_critical_issues": []
+      },
+      "inputs": {
+        "p1_log": "p1_8e1fbb90-7bc7-4d98-aea8-200cb37f8977.json",
+        "p1_record_files": [
+          "templatedemo.csv"
+        ],
+        "p2_log": "p2_b36d8d1c-871c-4a4c-9a02-b06098d6b155.json",
+        "policy": {
+          "block_on_duplicate": true,
+          "trusted_template_enabled": true
+        },
+        "trusted": {
+          "identity_key": "janaki sai rupa venigalla|american express corp.|",
+          "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+          "manual_approved_streak": 0,
+          "same_template": false,
+          "same_employee_client": true,
+          "accepted_missing_fields": []
+        }
+      },
+      "trusted_context": {
+        "identity_key": "janaki sai rupa venigalla|american express corp.|",
+        "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+        "manual_approved_streak": 0,
+        "same_template": false,
+        "same_employee_client": true,
+        "accepted_missing_fields": []
+      },
+      "final_status": "APPROVED",
+      "review_action": "MANUAL_APPROVE",
+      "review_action_by": "reviewer",
+      "review_action_at": "2026-04-09T11:22:02.436625",
+      "review_comment": null,
+      "data_corrected": false
+    },
+    "16052906-b2bd-4e7b-82ba-adc271fccfb5": {
+      "decision_id": "16052906-b2bd-4e7b-82ba-adc271fccfb5",
+      "p3_log": "p3_16052906-b2bd-4e7b-82ba-adc271fccfb5.json",
+      "created_at": "2026-04-09T11:23:11.383595",
+      "final_decision": "MANUAL_REVIEW",
+      "approval_type": "MANUAL_REVIEW",
+      "summary": "Routed to manual review due to blocking issues.",
+      "manual_review_reasons": [
+        {
+          "field": "required_fields",
+          "reason_code": "REQUIRED_FIELDS_MISSING",
+          "message": "Missing required fields: vendor_name",
+          "severity": "CRITICAL"
+        },
+        {
+          "field": "pipeline1",
+          "reason_code": "PIPELINE1_MANUAL_REVIEW",
+          "message": "Pipeline 1 manual review reasons: vendor_name",
+          "severity": "CRITICAL"
+        }
+      ],
+      "decision_audit": {
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "comparison_result": "MATCH",
+        "blocking_quality_flags": [],
+        "quality_flags_observed": [],
+        "duplicate_detected": false,
+        "critical_issues": [
+          {
+            "code": "REQUIRED_FIELDS_MISSING",
+            "message": "Missing required fields: vendor_name"
+          },
+          {
+            "code": "PIPELINE1_MANUAL_REVIEW",
+            "message": "Pipeline 1 flagged this submission for manual review."
+          }
+        ],
+        "non_critical_issues": []
+      },
+      "inputs": {
+        "p1_log": "p1_aab832a7-9338-42b1-82c7-dc123b1b23d2.json",
+        "p1_record_files": [
+          "templatedemo - Copy.csv"
+        ],
+        "p2_log": "p2_fcbba820-dda9-4d3f-964c-938b4c442a7e.json",
+        "policy": {
+          "block_on_duplicate": true,
+          "trusted_template_enabled": true
+        },
+        "trusted": {
+          "identity_key": "janaki sai rupa venigalla|american express corp.|",
+          "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+          "manual_approved_streak": 1,
+          "same_template": true,
+          "same_employee_client": true,
+          "accepted_missing_fields": [
+            "vendor_name"
+          ]
+        }
+      },
+      "trusted_context": {
+        "identity_key": "janaki sai rupa venigalla|american express corp.|",
+        "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+        "manual_approved_streak": 1,
+        "same_template": true,
+        "same_employee_client": true,
+        "accepted_missing_fields": [
+          "vendor_name"
+        ]
+      },
+      "final_status": "APPROVED",
+      "review_action": "MANUAL_APPROVE",
+      "review_action_by": "reviewer",
+      "review_action_at": "2026-04-09T11:23:19.229849",
+      "review_comment": null,
+      "data_corrected": false
+    },
+    "52580546-49c7-4aa8-995b-c03f94adbe5a": {
+      "decision_id": "52580546-49c7-4aa8-995b-c03f94adbe5a",
+      "p3_log": "p3_52580546-49c7-4aa8-995b-c03f94adbe5a.json",
+      "created_at": "2026-04-09T11:23:46.946314",
+      "final_decision": "MANUAL_REVIEW",
+      "approval_type": "MANUAL_REVIEW",
+      "summary": "Routed to manual review due to blocking issues.",
+      "manual_review_reasons": [
+        {
+          "field": "required_fields",
+          "reason_code": "REQUIRED_FIELDS_MISSING",
+          "message": "Missing required fields: vendor_name",
+          "severity": "CRITICAL"
+        },
+        {
+          "field": "pipeline1",
+          "reason_code": "PIPELINE1_MANUAL_REVIEW",
+          "message": "Pipeline 1 manual review reasons: vendor_name",
+          "severity": "CRITICAL"
+        }
+      ],
+      "decision_audit": {
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "comparison_result": "MATCH",
+        "blocking_quality_flags": [],
+        "quality_flags_observed": [],
+        "duplicate_detected": false,
+        "critical_issues": [
+          {
+            "code": "REQUIRED_FIELDS_MISSING",
+            "message": "Missing required fields: vendor_name"
+          },
+          {
+            "code": "PIPELINE1_MANUAL_REVIEW",
+            "message": "Pipeline 1 flagged this submission for manual review."
+          }
+        ],
+        "non_critical_issues": []
+      },
+      "inputs": {
+        "p1_log": "p1_9826b386-b929-4176-89ce-2a6ce2ac5898.json",
+        "p1_record_files": [
+          "templatedemo - Copy (2).csv"
+        ],
+        "p2_log": "p2_12e8ba6e-490c-4d15-a678-cef1d4bd2808.json",
+        "policy": {
+          "block_on_duplicate": true,
+          "trusted_template_enabled": true
+        },
+        "trusted": {
+          "identity_key": "janaki sai rupa venigalla|american express corp.|",
+          "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+          "manual_approved_streak": 2,
+          "same_template": true,
+          "same_employee_client": true,
+          "accepted_missing_fields": [
+            "vendor_name"
+          ]
+        }
+      },
+      "trusted_context": {
+        "identity_key": "janaki sai rupa venigalla|american express corp.|",
+        "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+        "manual_approved_streak": 2,
+        "same_template": true,
+        "same_employee_client": true,
+        "accepted_missing_fields": [
+          "vendor_name"
+        ]
+      },
+      "final_status": "APPROVED",
+      "review_action": "MANUAL_APPROVE",
+      "review_action_by": "reviewer",
+      "review_action_at": "2026-04-09T11:23:54.212323",
+      "review_comment": null,
+      "data_corrected": false
+    },
+    "b1fa0118-49c1-4671-aa4b-b3565918983a": {
+      "decision_id": "b1fa0118-49c1-4671-aa4b-b3565918983a",
+      "p3_log": "p3_b1fa0118-49c1-4671-aa4b-b3565918983a.json",
+      "created_at": "2026-04-09T11:24:26.754783",
+      "final_decision": "MANUAL_REVIEW",
+      "approval_type": "MANUAL_REVIEW",
+      "summary": "Routed to manual review due to blocking issues.",
+      "manual_review_reasons": [
+        {
+          "field": "required_fields",
+          "reason_code": "REQUIRED_FIELDS_MISSING",
+          "message": "Missing required fields: vendor_name",
+          "severity": "CRITICAL"
+        },
+        {
+          "field": "pipeline1",
+          "reason_code": "PIPELINE1_MANUAL_REVIEW",
+          "message": "Pipeline 1 manual review reasons: vendor_name",
+          "severity": "CRITICAL"
+        }
+      ],
+      "decision_audit": {
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "comparison_result": "MATCH",
+        "blocking_quality_flags": [],
+        "quality_flags_observed": [],
+        "duplicate_detected": false,
+        "critical_issues": [
+          {
+            "code": "REQUIRED_FIELDS_MISSING",
+            "message": "Missing required fields: vendor_name"
+          },
+          {
+            "code": "PIPELINE1_MANUAL_REVIEW",
+            "message": "Pipeline 1 flagged this submission for manual review."
+          }
+        ],
+        "non_critical_issues": []
+      },
+      "inputs": {
+        "p1_log": "p1_71b71c2b-d7dd-418f-979d-e4967135ba94.json",
+        "p1_record_files": [
+          "templatedemo - Copy (3).csv"
+        ],
+        "p2_log": "p2_d0d4878d-1212-4f85-83e8-afd65af5cb3a.json",
+        "policy": {
+          "block_on_duplicate": true,
+          "trusted_template_enabled": true
+        },
+        "trusted": {
+          "identity_key": "janaki sai rupa venigalla|american express corp.|",
+          "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+          "manual_approved_streak": 3,
+          "same_template": true,
+          "same_employee_client": true,
+          "accepted_missing_fields": [
+            "vendor_name"
+          ]
+        }
+      },
+      "trusted_context": {
+        "identity_key": "janaki sai rupa venigalla|american express corp.|",
+        "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+        "manual_approved_streak": 3,
+        "same_template": true,
+        "same_employee_client": true,
+        "accepted_missing_fields": [
+          "vendor_name"
+        ]
+      },
+      "final_status": "APPROVED",
+      "review_action": "MANUAL_APPROVE",
+      "review_action_by": "reviewer",
+      "review_action_at": "2026-04-09T11:24:40.122265",
+      "review_comment": null,
+      "data_corrected": false
+    },
+    "f3eb6eef-9738-489d-9367-5459d4fe7387": {
+      "decision_id": "f3eb6eef-9738-489d-9367-5459d4fe7387",
+      "p3_log": "p3_f3eb6eef-9738-489d-9367-5459d4fe7387.json",
+      "created_at": "2026-04-09T11:25:16.840176",
+      "final_decision": "MANUAL_REVIEW",
+      "approval_type": "MANUAL_REVIEW",
+      "summary": "Routed to manual review due to blocking issues.",
+      "manual_review_reasons": [
+        {
+          "field": "required_fields",
+          "reason_code": "REQUIRED_FIELDS_MISSING",
+          "message": "Missing required fields: vendor_name",
+          "severity": "CRITICAL"
+        },
+        {
+          "field": "pipeline1",
+          "reason_code": "PIPELINE1_MANUAL_REVIEW",
+          "message": "Pipeline 1 manual review reasons: vendor_name",
+          "severity": "CRITICAL"
+        }
+      ],
+      "decision_audit": {
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "comparison_result": "MATCH",
+        "blocking_quality_flags": [],
+        "quality_flags_observed": [],
+        "duplicate_detected": false,
+        "critical_issues": [
+          {
+            "code": "REQUIRED_FIELDS_MISSING",
+            "message": "Missing required fields: vendor_name"
+          },
+          {
+            "code": "PIPELINE1_MANUAL_REVIEW",
+            "message": "Pipeline 1 flagged this submission for manual review."
+          }
+        ],
+        "non_critical_issues": []
+      },
+      "inputs": {
+        "p1_log": "p1_482a6dad-bb26-43d1-83f6-5faa57c9e904.json",
+        "p1_record_files": [
+          "templatedemo - Copy (4).csv"
+        ],
+        "p2_log": "p2_2f7a2233-5e94-4f74-8153-79aac7f7250b.json",
+        "policy": {
+          "block_on_duplicate": true,
+          "trusted_template_enabled": true
+        },
+        "trusted": {
+          "identity_key": "janaki sai rupa venigalla|american express corp.|",
+          "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+          "manual_approved_streak": 4,
+          "same_template": true,
+          "same_employee_client": true,
+          "accepted_missing_fields": [
+            "vendor_name"
+          ]
+        }
+      },
+      "trusted_context": {
+        "identity_key": "janaki sai rupa venigalla|american express corp.|",
+        "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+        "manual_approved_streak": 4,
+        "same_template": true,
+        "same_employee_client": true,
+        "accepted_missing_fields": [
+          "vendor_name"
+        ]
+      },
+      "final_status": "APPROVED",
+      "review_action": "MANUAL_APPROVE",
+      "review_action_by": "reviewer",
+      "review_action_at": "2026-04-09T11:25:24.771828",
+      "review_comment": null,
+      "data_corrected": false
+    },
+    "599057d3-945f-4971-a6d7-da9567331a0d": {
+      "decision_id": "599057d3-945f-4971-a6d7-da9567331a0d",
+      "p3_log": "p3_599057d3-945f-4971-a6d7-da9567331a0d.json",
+      "created_at": "2026-04-09T11:26:24.475418",
+      "final_decision": "AUTO_APPROVE_TRUSTED_TEMPLATE",
+      "approval_type": "AUTO_APPROVE_TRUSTED_TEMPLATE",
+      "summary": "Auto-approved via trusted template path.",
+      "manual_review_reasons": [],
+      "decision_audit": {
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "comparison_result": "MATCH",
+        "blocking_quality_flags": [],
+        "quality_flags_observed": [],
+        "duplicate_detected": false,
+        "critical_issues": [],
+        "non_critical_issues": []
+      },
+      "inputs": {
+        "p1_log": "p1_6d520fd0-d975-4a02-bab5-8a1e9563f3c9.json",
+        "p1_record_files": [
+          "templatedemo - Copy (5).csv"
+        ],
+        "p2_log": "p2_c73c7be9-a6f4-4df6-af48-02b4ddb0b71d.json",
+        "policy": {
+          "block_on_duplicate": true,
+          "trusted_template_enabled": true
+        },
+        "trusted": {
+          "identity_key": "janaki sai rupa venigalla|american express corp.|",
+          "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+          "manual_approved_streak": 5,
+          "same_template": true,
+          "same_employee_client": true,
+          "accepted_missing_fields": [
+            "vendor_name"
+          ]
+        }
+      },
+      "trusted_context": {
+        "identity_key": "janaki sai rupa venigalla|american express corp.|",
+        "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+        "manual_approved_streak": 5,
+        "same_template": true,
+        "same_employee_client": true,
+        "accepted_missing_fields": [
+          "vendor_name"
+        ]
+      },
+      "final_status": "APPROVED",
+      "review_action": "SYSTEM_AUTO_APPROVE",
+      "review_action_by": "system",
+      "review_action_at": "2026-04-09T11:26:24.475418",
+      "review_comment": null
+    }
+  }
+}

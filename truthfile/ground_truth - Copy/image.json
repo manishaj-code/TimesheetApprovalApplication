@@ -1,0 +1,87 @@
+{
+  "employee_name": "Sai Baba Malik",
+  "client_name": "Gigabit",
+  "vendor_name": null,
+  "timesheet_type": null,
+  "start_date": "2026-04-07",
+  "end_date": "2026-04-13",
+  "total_hours": 60.0,
+  "timesheet_status": null,
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": "Please Select",
+      "billing_type": "Regular",
+      "daily_entries": [
+        {
+          "work_date": "2026-04-07",
+          "hours_worked": 5.0
+        },
+        {
+          "work_date": "2026-04-08",
+          "hours_worked": 7.0
+        },
+        {
+          "work_date": "2026-04-09",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-10",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-13",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "Please Select",
+      "billing_type": "Non-Billa.",
+      "daily_entries": [
+        {
+          "work_date": "2026-04-07",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-08",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-09",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-10",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-13",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [
+    "vendor_name",
+    "timesheet_status",
+    "approver_signature"
+  ],
+  "conflicts": []
+}

@@ -1,0 +1,52 @@
+{
+  "employee_name": "Ranaveer Chelimela",
+  "client_name": "Commonwealth of Kentucky",
+  "vendor_name": "Vyzer Solutions, Inc",
+  "timesheet_type": "Weekly",
+  "start_date": "2026-03-30",
+  "end_date": "2026-04-05",
+  "total_hours": 24.0,
+  "timesheet_status": null,
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": null,
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2026-03-30",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-03-31",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-03",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-04-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-04-05",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [
+    "timesheet_status",
+    "approver_signature"
+  ],
+  "conflicts": []
+}

@@ -1,0 +1,49 @@
+{
+  "employee_name": "KISCUS0033 - Sai Nigidala",
+  "client_name": "Enhabit Home Health",
+  "vendor_name": "Koantek",
+  "timesheet_type": null,
+  "start_date": "2025-12-28",
+  "end_date": "2026-01-03",
+  "total_hours": 32.0,
+  "timesheet_status": "Approved",
+  "approver_signature": "Theresa Shira",
+  "daily_entries": [
+    {
+      "project_name": "Enhabit - USA SI.",
+      "billing_type": "Billable",
+      "daily_entries": [
+        {
+          "work_date": "2025-12-28",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-29",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-30",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-31",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

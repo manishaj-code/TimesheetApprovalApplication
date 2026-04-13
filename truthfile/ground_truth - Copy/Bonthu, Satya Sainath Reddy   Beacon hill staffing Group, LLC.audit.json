@@ -1,0 +1,60 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nAuthor: administrator\nCreator: Microsoft Office Word\nProducer: Aspose.Words for .NET 14.8.0.0\nTitle: Northwind Traders\n--- END METADATA ---\n\nBeacon Hill Solutions Group, LLC and Subsidiaries\nCandidate Information\nReddy, Sainath\nCompany Information\nFarm Bureau Financial Services\n5400 University Ave.\nWest Des Moines, IA 50266-5950\nTime Class Sun 11/23 Mon 11/24 Tue 11/25 Wed 11/26 Thu 11/27 Fri 11/28 Sat 11/29 Total\n8:00a-4:30p\n- 0:30\nbreak\n8:00a-4:30p\n- 0:30\nbreak\n8:00a-4:30p\n- 0:30\nbreak\nRegular Pay    .00   8.00   8.00   8.00    .00    .00    .00 24.00\nTotal 0.00 8.00 8.00 8.00 0.00 0.00 0.00  24.00\nSubmitted By: Sainath Reddy\nDate:  11/30/2025 ET\nApproved By:  Jamie Hansen\nDate:  12/02/2025 ET",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Sainath Reddy",
+    "client_name": "Farm Bureau Financial Services",
+    "vendor_name": "Beacon Hill Solutions Group, LLC",
+    "timesheet_type": "Weekly",
+    "start_date": "2025-11-23",
+    "end_date": "2025-11-29",
+    "total_hours": 24.0,
+    "timesheet_status": null,
+    "approver_signature": "Jamie Hansen",
+    "daily_entries": [
+      {
+        "project_name": null,
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-11-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-24",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-11-25",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-11-26",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-11-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-29",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

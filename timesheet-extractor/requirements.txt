@@ -1,0 +1,13 @@
+streamlit
+pandas
+pypdf
+pypdfium2
+python-docx
+python-pptx
+pillow
+boto3
+python-dotenv
+openpyxl
+langchain-aws
+langchain-core
+pydantic

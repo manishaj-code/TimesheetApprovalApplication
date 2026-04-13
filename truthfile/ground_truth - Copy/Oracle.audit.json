@@ -1,0 +1,75 @@
+{
+  "sent": {
+    "file_type": "png",
+    "is_image": true,
+    "has_images": true,
+    "raw_text": "",
+    "page_count": 1,
+    "quality_flags": [
+      "blurry_or_low_detail",
+      "possibly_cropped_or_cutoff"
+    ]
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Yasmeen Syed",
+    "client_name": "Walmart Pharmacy",
+    "vendor_name": "Oracle",
+    "timesheet_type": null,
+    "start_date": "2022-12-25",
+    "end_date": "2023-01-03",
+    "total_hours": 32.0,
+    "timesheet_status": null,
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "Walmart Pharmacy_Continous Mod",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2022-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2022-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2022-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2022-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2022-12-29",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2022-12-30",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2022-12-31",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2023-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2023-01-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2023-01-03",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

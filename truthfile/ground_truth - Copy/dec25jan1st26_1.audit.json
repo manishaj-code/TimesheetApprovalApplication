@@ -1,0 +1,98 @@
+{
+  "sent": {
+    "file_type": "png",
+    "is_image": true,
+    "has_images": true,
+    "raw_text": "",
+    "page_count": 1,
+    "quality_flags": [
+      "low_resolution",
+      "blurry_or_low_detail",
+      "possibly_cropped_or_cutoff"
+    ]
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Avinash Niddara",
+    "client_name": null,
+    "vendor_name": null,
+    "timesheet_type": "Weekly",
+    "start_date": "2022-12-29",
+    "end_date": "2023-01-04",
+    "total_hours": 48.0,
+    "timesheet_status": "Approved",
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "Bunzl-DevelopmentTeam",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2022-12-29",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2022-12-30",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2022-12-31",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2023-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2023-01-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2023-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2023-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "Administrative",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2022-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2022-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2022-12-31",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2023-01-01",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2023-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2023-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2023-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Microsoft Reporting Services 15.0.0.0\nProducer: Microsoft Reporting Services PDF Rendering Extension 15.0.0.0\n--- END METADATA ---\n\nProject\nTask / Description\nActivity\nLocation\n08 Dec\n09 Dec\n10 Dec\n11 Dec\n12 Dec\n13 Dec\nGCW Deployment - Testing\nDeliverables -Other\nIST 1\nEvents & Infosessions\nEvents & General \nInfosessions\n0.50\nNA Shared SDL - Meetings & KNOEX\nKnowledge Transfer\n4.00\n3.00\n8.00\n8.00\n7.50\nRWA Functional Support Break Fix\n4.00\n5.00\nRWA Knowledge Exchange\nKnowledge Exchange\n8.00\n8.00\n8.00\n8.00\n8.00\n16. December 2025 12:47:01\nPage \n1\n of \n6\nTimesheet Report\nUnique Timesheet \nNumber:\n37594\n7\nEmployee \nName:\nChevula Ramana\nTimesheet Period:\n2025050\n\n--- PAGE BREAK ---\n\n14 Dec\nTotal\n0.00\n0.00\n0.50\n30.50\n9.00\n0.00\n40.00\n16. December 2025 12:47:01\nPage \n2\n of \n6\nTimesheet Report\nUnique Timesheet \nNumber:\n37594\n7\nEmployee \nName:\nChevula Ramana\nTimesheet Period:\n2025050\n\n--- PAGE BREAK ---\n\n16. December 2025 12:47:01\nPage \n3\n of \n6\nTimesheet Report\nUnique Timesheet \nNumber:\n37594\n7\nEmployee \nName:\nChevula Ramana\nTimesheet Period:\n2025050\n\n--- PAGE BREAK ---\n\n16. December 2025 12:47:01\nPage \n4\n of \n6\nTimesheet Report\nUnique Timesheet \nNumber:\n37594\n7\nEmployee \nName:\nChevula Ramana\nTimesheet Period:\n2025050\n\n--- PAGE BREAK ---\n\n16. December 2025 12:47:01\nPage \n5\n of \n6\nTimesheet Report\nUnique Timesheet \nNumber:\n37594\n7\nEmployee \nName:\nChevula Ramana\nTimesheet Period:\n2025050\n\n--- PAGE BREAK ---\n\n16. December 2025 12:47:01\nPage \n6\n of \n6\nTimesheet Report\nUnique Timesheet \nNumber:\n37594\n7\nEmployee \nName:\nChevula Ramana\nTimesheet Period:\n2025050",
+    "page_count": 6,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Chevula Ramana",
+    "client_name": null,
+    "vendor_name": null,
+    "timesheet_type": null,
+    "start_date": "2025-12-08",
+    "end_date": "2025-12-14",
+    "total_hours": 79.0,
+    "timesheet_status": null,
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "GCW Deployment - Testing",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.5
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "NA Shared SDL - Meetings & KNOEX",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 4.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 3.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 7.5
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "RWA Functional Support Break Fix",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 4.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 5.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "RWA Knowledge Exchange",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [
+      "client_name",
+      "vendor_name",
+      "timesheet_status",
+      "approver_signature"
+    ],
+    "conflicts": []
+  }
+}

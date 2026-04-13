@@ -1,0 +1,91 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Crystal Reports\nProducer: Powered By Crystal\n--- END METADATA ---\n\nTimesheet - Daily Hours (TFW)\nDate Range: 12/22/2025 - 01/04/2026\nRegional Income Tax Agency\nStart Date Start Time Lun Brk Out Time\nRegular Overtime Other Error\nHours Hours Hours Msg NoneDepartmentDepartment\nMiryala, Divya\nSal & Oth Hours: Vacation NoneInformatioInformatio Mon 8.0012/22/2025\n8.4306:06 pm 0 009:20 am12/23/2025 NoneInformatioInformatio Tue\n8.1806:13 pm 0 009:20 am12/24/2025 NoneInformatioInformatio Wed\nWeek 1 Subtotal: 8.000.0016.62\n8.8206:59 pm 0 009:30 am12/29/2025 NoneInformatioInformatio Mon\n8.2505:45 pm 0 009:00 am12/30/2025 NoneInformatioInformatio Tue\n7.5805:30 pm 0 009:20 am12/31/2025 NoneInformatioInformatio Wed\n8.0005:45 pm 0 009:15 am01/02/2026 NoneInformatioInformatio Fri\nWeek 2 Subtotal: 0.000.0032.65\nEmployee Total 8.000.0049.27\nReport Totals: 8.000.0049.27\nAutomatic Lunches are not displayed for IDA (In for Day Again) punches Page 1 of 101/05/2026  01:21 PM",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Divya Miryala",
+    "client_name": "Regional Income Tax Agency",
+    "vendor_name": null,
+    "timesheet_type": null,
+    "start_date": "2025-12-22",
+    "end_date": "2026-01-04",
+    "total_hours": 49.27,
+    "timesheet_status": null,
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "Informatio",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 8.43
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 8.18
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 8.82
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 8.25
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 7.58
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [
+      "approver_signature",
+      "timesheet_status"
+    ],
+    "conflicts": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "employee_name": "Janaki Sai Rupa Venigalla",
+  "client_name": "American Express Corp.",
+  "vendor_name": "empower",
+  "timesheet_type": "Weekly",
+  "start_date": "2026-01-05",
+  "end_date": "2026-01-11",
+  "total_hours": 40.0,
+  "timesheet_status": "Approved",
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": "American Express Corp.,Saume...",
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

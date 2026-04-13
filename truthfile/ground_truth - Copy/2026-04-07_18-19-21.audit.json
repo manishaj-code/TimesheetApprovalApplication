@@ -1,0 +1,64 @@
+{
+  "sent": {
+    "file_type": "jpg",
+    "is_image": true,
+    "has_images": true,
+    "raw_text": "",
+    "page_count": 1,
+    "quality_flags": [
+      "low_resolution",
+      "blurry_or_low_detail",
+      "possibly_cropped_or_cutoff"
+    ]
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "VKL Testing",
+    "client_name": "Lalu Tech",
+    "vendor_name": "NGR Slice",
+    "timesheet_type": null,
+    "start_date": "2026-02-02",
+    "end_date": "2026-02-08",
+    "total_hours": 40.0,
+    "timesheet_status": null,
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": null,
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2026-02-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-03",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-04",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-05",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-06",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-02-08",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

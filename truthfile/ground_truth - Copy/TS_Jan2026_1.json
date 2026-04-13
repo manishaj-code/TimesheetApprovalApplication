@@ -1,0 +1,942 @@
+{
+  "employee_name": "Kondapareni, Anjesh",
+  "client_name": null,
+  "vendor_name": null,
+  "timesheet_type": "Semi-Monthly",
+  "start_date": "2026-01-01",
+  "end_date": "2026-01-15",
+  "total_hours": 88.0,
+  "timesheet_status": "Approved",
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": "110.0004.07000.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07001.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07002.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07003.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07004.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07005.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07006.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07007.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07008.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07009.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07010.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07011.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "110.0004.07012.000001",
+      "billing_type": "R",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "LEA.1012",
+      "billing_type": "SL",
+      "daily_entries": [
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-05",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-08",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-09",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-10",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [
+    "client_name",
+    "vendor_name"
+  ],
+  "conflicts": []
+}

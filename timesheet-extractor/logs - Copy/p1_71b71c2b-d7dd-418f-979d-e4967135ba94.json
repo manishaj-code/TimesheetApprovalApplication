@@ -1,0 +1,120 @@
+{
+  "pipeline": "1 \u2014 Upload / Extract / Normalize",
+  "submission_id": "71b71c2b-d7dd-418f-979d-e4967135ba94",
+  "timestamp": "2026-04-09T11:24:10.772847",
+  "files_processed": 1,
+  "files_failed": 0,
+  "merged_records": 1,
+  "results": [
+    {
+      "files": [
+        "templatedemo - Copy (3).csv"
+      ],
+      "file_types": [
+        "csv"
+      ],
+      "status": "success",
+      "extracted": {
+        "employee_name": "Janaki Sai Rupa Venigalla",
+        "client_name": "American Express Corp.",
+        "vendor_name": null,
+        "timesheet_type": "Daily",
+        "start_date": "2026-01-15",
+        "end_date": "2026-01-15",
+        "total_hours": 8.0,
+        "timesheet_status": "Approved",
+        "approver_signature": null,
+        "daily_entries": [
+          {
+            "project_name": "AMEX Payments Platform",
+            "billing_type": "Billable",
+            "daily_entries": [
+              {
+                "work_date": "2026-01-15",
+                "hours_worked": 8.0
+              }
+            ]
+          }
+        ],
+        "required_fields_missing": [
+          "vendor_name"
+        ],
+        "conflicts": [],
+        "duplicate_submission": {
+          "detected": false
+        },
+        "quality_flags": [],
+        "p1_manual_review_reasons": [
+          "vendor_name"
+        ],
+        "review_decision": "MANUAL_REVIEW",
+        "details_fingerprint": "b8d9adb31c34bae95bf82f16e8556d40a4d57d6e15282d57a955ddb4f861659a",
+        "document_fingerprint": "0431b75db8346b27f1c855bf38341ca868ec27cec548b5babcc9bb68e152012c"
+      },
+      "conflicts": [],
+      "schema_error": null,
+      "llm_audits": [
+        {
+          "file": "templatedemo - Copy (3).csv",
+          "sent": {
+            "file_type": "csv",
+            "is_image": false,
+            "has_images": false,
+            "raw_text": "Name | Company | Vendor | Type | start_date | end_date | total_hours | timesheet_status | approver_signature | project_name | billing_type | work_date | hours_worked\nJanaki Sai Rupa Venigalla | American Express Corp. |  | Daily | 2026-01-15 | 2026-01-15 | 8 | Approved | null | AMEX Payments Platform | Billable | 2026-01-15 | 8",
+            "page_count": null,
+            "quality_flags": []
+          },
+          "schema_enforcement": "with_structured_output \u2192 Pydantic instance \u2705",
+          "validated_response": {
+            "employee_name": "Janaki Sai Rupa Venigalla",
+            "client_name": "American Express Corp.",
+            "vendor_name": null,
+            "timesheet_type": "Daily",
+            "start_date": "2026-01-15",
+            "end_date": "2026-01-15",
+            "total_hours": 8.0,
+            "timesheet_status": "Approved",
+            "approver_signature": null,
+            "daily_entries": [
+              {
+                "project_name": "AMEX Payments Platform",
+                "billing_type": "Billable",
+                "daily_entries": [
+                  {
+                    "work_date": "2026-01-15",
+                    "hours_worked": 8.0
+                  }
+                ]
+              }
+            ],
+            "required_fields_missing": [
+              "vendor_name"
+            ],
+            "conflicts": [],
+            "duplicate_submission": {
+              "detected": false
+            },
+            "quality_flags": [],
+            "p1_manual_review_reasons": [
+              "vendor_name"
+            ],
+            "review_decision": "MANUAL_REVIEW",
+            "details_fingerprint": "b8d9adb31c34bae95bf82f16e8556d40a4d57d6e15282d57a955ddb4f861659a",
+            "document_fingerprint": "0431b75db8346b27f1c855bf38341ca868ec27cec548b5babcc9bb68e152012c"
+          }
+        }
+      ],
+      "prechecks": [
+        {
+          "ext": "csv",
+          "page_count": null,
+          "quality_flags": [],
+          "meta": {},
+          "file_sha256": "75bf7c6eaaee33340bafe89fb3b945d6483a5b15ffe936de130456c0318461fa"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "log_file": "p1_71b71c2b-d7dd-418f-979d-e4967135ba94.json"
+}

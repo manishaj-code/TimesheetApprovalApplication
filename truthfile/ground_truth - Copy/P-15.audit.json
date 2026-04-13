@@ -1,0 +1,420 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36\nProducer: Skia/PDF m138\nTitle: Beeline - Time and Expense\n--- END METADATA ---\n\nQuick Links\n \nWelcome Sri Neeharika Tatineni \n\nTOTAL HOURS 0 0 8 8 8 8 8 40\n Time and Expense\nWelcome to Beeline Time Entry. For a brief introduction, view the Showcase Tour\nViewing timesheets for supplier: KELLY MITCHELL Group, Inc.\nApproved by Justin EkinsDec 29 2025, 11:04 AM EST\n Edit Timesheet\ncopy previous week\nNote: You are prohibited from entering future time\nIT - App Dev - Java - Sr hide details Manage Absences\nAssignment ID  126703\nIndustry  IT\nDate Range  9/25/2025 - 12/30/2025\nCost Center  Consumer Self Servicing\nHiring Manager  Justin Ekins\nTimesheet Approver Justin Ekins\nWeekend* Holiday\nRegular Time\nPay Code(required)\nSat\n12/13\nSun\n12/14\nMon\n12/15\nTue\n12/16\nWed\n12/17\nThu\n12/18\nFri\n12/19\nTOTAL\n \n8 8 8 8 8 40\nTimesheets\nE x p e n s e s\nsearch todayDec 13 - Dec 19, 2025\napproved\n40 hours\n\n\nMore Actions \n12/30/25, 1:09 PM Beeline - Time and Expense\nhttps://prod.beeline.com/capitalone/Assignments/TimeAndExpense/TimeAndExpense.aspx 1/2\n\n--- PAGE BREAK ---\n\nNote: You are prohibited from entering future time\n12/30/25, 1:09 PM Beeline - Time and Expense\nhttps://prod.beeline.com/capitalone/Assignments/TimeAndExpense/TimeAndExpense.aspx 2/2",
+    "page_count": 2,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Sri Neeharika Tatineni",
+    "client_name": "Capital One",
+    "vendor_name": "KELLY MITCHELL Group, Inc.",
+    "timesheet_type": null,
+    "start_date": "2025-09-25",
+    "end_date": "2025-12-30",
+    "total_hours": 40.0,
+    "timesheet_status": "Approved",
+    "approver_signature": "Justin Ekins",
+    "daily_entries": [
+      {
+        "project_name": "IT - App Dev - Java - Sr",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-09-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-09-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-09-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-09-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-09-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-09-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-15",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-10-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-15",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-11-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

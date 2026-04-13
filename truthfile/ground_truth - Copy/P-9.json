@@ -1,0 +1,49 @@
+{
+  "employee_name": "Katkoori,Sravanthi",
+  "client_name": "Independent Health Association Inc",
+  "vendor_name": "TEK",
+  "timesheet_type": "Weekly",
+  "start_date": "2025-12-28",
+  "end_date": "2026-01-03",
+  "total_hours": 32.0,
+  "timesheet_status": "Final Manager Approved",
+  "approver_signature": "ALLISA MURPHY",
+  "daily_entries": [
+    {
+      "project_name": null,
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2025-12-28",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-29",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-30",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-31",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

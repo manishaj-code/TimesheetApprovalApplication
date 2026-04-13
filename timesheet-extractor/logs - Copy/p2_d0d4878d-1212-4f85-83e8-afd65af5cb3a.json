@@ -1,0 +1,145 @@
+{
+  "pipeline": "2 \u2014 Comparison",
+  "comparison_id": "d0d4878d-1212-4f85-83e8-afd65af5cb3a",
+  "timestamp": "2026-04-09T11:24:20.399466",
+  "inputs": {
+    "p1_log": "p1_71b71c2b-d7dd-418f-979d-e4967135ba94.json",
+    "p1_record_files": [
+      "templatedemo - Copy (3).csv"
+    ],
+    "source_file_for_match": "templatedemo - Copy (3).csv",
+    "truth_document_file": "templatedemo - Copy (3).csv"
+  },
+  "truth_extracted": {
+    "employee_name": "Janaki Sai Rupa Venigalla",
+    "client_name": "American Express Corp.",
+    "vendor_name": null,
+    "timesheet_type": "Daily",
+    "start_date": "2026-01-15",
+    "end_date": "2026-01-15",
+    "total_hours": 8.0,
+    "timesheet_status": "Approved",
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "AMEX Payments Platform",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2026-01-15",
+            "hours_worked": 8.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  },
+  "truth_extraction_audit": {
+    "sent": {
+      "file_type": "csv",
+      "is_image": false,
+      "has_images": false,
+      "raw_text": "Name | Company | Vendor | Type | start_date | end_date | total_hours | timesheet_status | approver_signature | project_name | billing_type | work_date | hours_worked\nJanaki Sai Rupa Venigalla | American Express Corp. |  | Daily | 2026-01-15 | 2026-01-15 | 8 | Approved | null | AMEX Payments Platform | Billable | 2026-01-15 | 8",
+      "page_count": null,
+      "quality_flags": []
+    },
+    "schema_enforcement": "with_structured_output \u2192 Pydantic instance \u2705",
+    "validated_response": {
+      "employee_name": "Janaki Sai Rupa Venigalla",
+      "client_name": "American Express Corp.",
+      "vendor_name": null,
+      "timesheet_type": "Daily",
+      "start_date": "2026-01-15",
+      "end_date": "2026-01-15",
+      "total_hours": 8.0,
+      "timesheet_status": "Approved",
+      "approver_signature": null,
+      "daily_entries": [
+        {
+          "project_name": "AMEX Payments Platform",
+          "billing_type": "Billable",
+          "daily_entries": [
+            {
+              "work_date": "2026-01-15",
+              "hours_worked": 8.0
+            }
+          ]
+        }
+      ],
+      "required_fields_missing": [],
+      "conflicts": []
+    }
+  },
+  "comparison": {
+    "comparison_result": "MATCH",
+    "required_fields_missing": [
+      "vendor_name"
+    ],
+    "field_results": {
+      "employee_name": {
+        "status": "PASS",
+        "extracted": "Janaki Sai Rupa Venigalla",
+        "expected": "Janaki Sai Rupa Venigalla"
+      },
+      "client_name": {
+        "status": "PASS",
+        "extracted": "American Express Corp.",
+        "expected": "American Express Corp."
+      },
+      "vendor_name": {
+        "status": "MISSING",
+        "extracted": null,
+        "expected": null
+      },
+      "timesheet_type": {
+        "status": "PASS",
+        "extracted": "Daily",
+        "expected": "Daily"
+      },
+      "period": {
+        "status": "PASS",
+        "extracted": "2026-01-15..2026-01-15",
+        "expected": "2026-01-15..2026-01-15"
+      },
+      "total_hours": {
+        "status": "PASS",
+        "extracted": 8.0,
+        "expected": 8.0
+      },
+      "timesheet_status_or_signature": {
+        "status": "PASS",
+        "extracted": {
+          "timesheet_status": "Approved",
+          "approver_signature": null
+        }
+      }
+    },
+    "tolerances": {
+      "hours_tolerance": 0.01
+    },
+    "duplicate_detected": false,
+    "quality_flags": [],
+    "issues": [],
+    "day_wise_comparison": [
+      {
+        "work_date": "2026-01-15",
+        "extracted_day_total": 8.0,
+        "expected_day_total": 8.0,
+        "delta": 0.0,
+        "status": "PASS",
+        "project_breakdown": [
+          {
+            "project_name": "amex payments platform",
+            "billing_type": "billable",
+            "extracted_hours": 8.0,
+            "expected_hours": 8.0,
+            "delta": 0.0,
+            "status": "PASS"
+          }
+        ]
+      }
+    ]
+  },
+  "log_file": "p2_d0d4878d-1212-4f85-83e8-afd65af5cb3a.json"
+}

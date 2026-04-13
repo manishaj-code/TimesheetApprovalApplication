@@ -1,0 +1,84 @@
+{
+  "employee_name": "KOTA, KRISHNA",
+  "client_name": null,
+  "vendor_name": "Paycom",
+  "timesheet_type": "Semi-Monthly",
+  "start_date": "2025-12-01",
+  "end_date": "2025-12-15",
+  "total_hours": 88.0,
+  "timesheet_status": null,
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": "20000110-Mai...",
+      "billing_type": "Billable",
+      "daily_entries": [
+        {
+          "work_date": "2025-12-01",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-02",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-03",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-04",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-05",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-06",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-07",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-08",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-09",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-10",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-11",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-12",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-13",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-14",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-15",
+          "hours_worked": 8.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [
+    "client_name",
+    "vendor_name"
+  ],
+  "conflicts": []
+}

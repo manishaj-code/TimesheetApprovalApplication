@@ -1,0 +1,83 @@
+{
+  "employee_name": "Harish Anumolu",
+  "client_name": "Deloitte Services,LP",
+  "vendor_name": "Infotech Prism LLC",
+  "timesheet_type": "Weekly",
+  "start_date": "2022-12-29",
+  "end_date": "2023-01-04",
+  "total_hours": 40.0,
+  "timesheet_status": null,
+  "approver_signature": "Nischal Kona",
+  "daily_entries": [
+    {
+      "project_name": "Deloitte Services,LP : CON_4509233492_Deloitte Tax SDT Enablement",
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2022-12-29",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2022-12-30",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2022-12-31",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2023-01-01",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2023-01-02",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2023-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2023-01-04",
+          "hours_worked": 0.0
+        }
+      ]
+    },
+    {
+      "project_name": "CL US Indirect Projects: Fringe",
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2022-12-29",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2022-12-30",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2022-12-31",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2023-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2023-01-02",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2023-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2023-01-04",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

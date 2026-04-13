@@ -1,0 +1,236 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0\nProducer: Skia/PDF m143\nTitle: Print Report\n--- END METADATA ---\n\n8.00 8.50 11.00 9.00 8.00 44.50\n10.50 8.00 8.50 13.00 40.00\n8.00 8.00\n8.00 10.50 8.00 8.50 0.00 0.00 8.50 11.00 8.00 0.00 0.00 0.00 0.00 9.00 13.00 8.00 92.50\nCOMMONWEALTH OF KENTUCKY\nCONTRACTOR TIME REPORTING\nPay Period Ending: 12/31/2025\nPrinted on: 1/6/2026\nNAME: MOUNIKA MADADI\nVENDOR: TEK\nTASK ORDER #: 2000037\nTASK END DATE: 06/30/2026\nAVAILABLE HOURS: 1119\nAccounting\nCode #\nType #\nProject\nHAAXAA #\nNA #\nAdminSppt\nHWWCOA\n# NA #\nMPPA-\nHWWCOK\n# NA #\n2020 CIRS\n75/25\nDaily Totals\nTotal Hours Worked:   92.50\nTotal Leave W/O Pay:  0.00\nI certify that the daily hours worked are correct.\nContractor's Signature Supervisor's Signature\n12/16/2025\n12/17/2025\n12/18/2025\n12/19/2025\n12/20/2025\n12/21/2025\n12/22/2025\n12/23/2025\n12/24/2025\n12/25/2025\n12/26/2025\n12/27/2025\n12/28/2025\n12/29/2025\n12/30/2025\n12/31/2025\nTotals",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "MOUNIKA MADADI",
+    "client_name": "COMMONWEALTH OF KENTUCKY",
+    "vendor_name": "TEK",
+    "timesheet_type": null,
+    "start_date": "2025-12-16",
+    "end_date": "2025-12-31",
+    "total_hours": 92.5,
+    "timesheet_status": null,
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": null,
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 8.5
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 11.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 9.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 9.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 13.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 8.0
+          }
+        ]
+      },
+      {
+        "project_name": "MPPA-HWWCOK",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 10.5
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 8.5
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 13.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "2020 CIRS 75/25",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

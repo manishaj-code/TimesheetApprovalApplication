@@ -1,0 +1,49 @@
+{
+  "employee_name": "Praveen Rayapati",
+  "client_name": null,
+  "vendor_name": "Sentara",
+  "timesheet_type": "Weekly",
+  "start_date": "2026-01-11",
+  "end_date": "2026-01-17",
+  "total_hours": 40.0,
+  "timesheet_status": "Approved",
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": null,
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2026-01-11",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-12",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-13",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-14",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-15",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-16",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-17",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

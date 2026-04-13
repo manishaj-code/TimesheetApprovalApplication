@@ -1,0 +1,44 @@
+{
+  "pipeline": "3 \u2014 Decision Engine",
+  "decision_id": "599057d3-945f-4971-a6d7-da9567331a0d",
+  "timestamp": "2026-04-09T11:26:24.475418",
+  "inputs": {
+    "p1_log": "p1_6d520fd0-d975-4a02-bab5-8a1e9563f3c9.json",
+    "p1_record_files": [
+      "templatedemo - Copy (5).csv"
+    ],
+    "p2_log": "p2_c73c7be9-a6f4-4df6-af48-02b4ddb0b71d.json",
+    "policy": {
+      "block_on_duplicate": true,
+      "trusted_template_enabled": true
+    },
+    "trusted": {
+      "identity_key": "janaki sai rupa venigalla|american express corp.|",
+      "template_hash": "225be97fc676972c834f28607d6c942884282a4df11a65549627daa9d4cd478c",
+      "manual_approved_streak": 5,
+      "same_template": true,
+      "same_employee_client": true,
+      "accepted_missing_fields": [
+        "vendor_name"
+      ]
+    }
+  },
+  "decision": {
+    "decision": "AUTO_APPROVE_TRUSTED_TEMPLATE",
+    "approval_type": "AUTO_APPROVE_TRUSTED_TEMPLATE",
+    "manual_review_reasons": [],
+    "summary": "Auto-approved via trusted template path.",
+    "audit": {
+      "required_fields_missing": [
+        "vendor_name"
+      ],
+      "comparison_result": "MATCH",
+      "blocking_quality_flags": [],
+      "quality_flags_observed": [],
+      "duplicate_detected": false,
+      "critical_issues": [],
+      "non_critical_issues": []
+    }
+  },
+  "log_file": "p3_599057d3-945f-4971-a6d7-da9567331a0d.json"
+}

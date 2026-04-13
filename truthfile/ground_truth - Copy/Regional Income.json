@@ -1,0 +1,80 @@
+{
+  "employee_name": "Divya Miryala",
+  "client_name": "Regional Income Tax Agency",
+  "vendor_name": null,
+  "timesheet_type": null,
+  "start_date": "2025-12-22",
+  "end_date": "2026-01-04",
+  "total_hours": 49.27,
+  "timesheet_status": null,
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": "Informatio",
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2025-12-22",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-23",
+          "hours_worked": 8.43
+        },
+        {
+          "work_date": "2025-12-24",
+          "hours_worked": 8.18
+        },
+        {
+          "work_date": "2025-12-25",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-26",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-27",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-28",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-29",
+          "hours_worked": 8.82
+        },
+        {
+          "work_date": "2025-12-30",
+          "hours_worked": 8.25
+        },
+        {
+          "work_date": "2025-12-31",
+          "hours_worked": 7.58
+        },
+        {
+          "work_date": "2026-01-01",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-02",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2026-01-03",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2026-01-04",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [
+    "approver_signature",
+    "timesheet_status"
+  ],
+  "conflicts": []
+}

@@ -1,0 +1,95 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Paycom\nProducer: iOS Version 26.1 (Build 23B85) Quartz PDFContext\nTitle: Paycom\n--- END METADATA ---\n\nCollapse All\nWeb Time Sheet\nName KOTA, KRISHNA Selected Pay Period 12/01/2025 - 12/15/2025 (Current Period) - Semi-Monthly\nClock Web Time Sheet (WEB01) Badge #\nTime Sheet Table\nDate Pay Code INAllocationOUTINAllocationOUTHoursTotal HoursDollarsOverrideCommentsMissing Punch\nMon 12/01\n[R] Regular 20000110-Mai… 8.008.00\nTue 12/02\n[R] Regular 20000110-Mai… 8.008.00\nWed 12/03\n[R] Regular 20000110-Mai… 8.008.00\nThu 12/04\n[R] Regular 20000110-Mai… 8.008.00\nFri 12/05\n[R] Regular 20000110-Mai… 8.008.00\nSat 12/06\nSun 12/07\nWeekly Totals40.00 $0.00\nMon 12/08\n[R] Regular 20000110-Mai… 8.008.00\nTue 12/09\n[R] Regular 20000110-Mai… 8.008.00\nWed 12/10\n[R] Regular 20000110-Mai… 8.008.00\nThu 12/11\n[R] Regular 20000110-Mai… 8.008.00\nFri 12/12\n[R] Regular 20000110-Mai… 8.008.00\nSat 12/13\nSun 12/14\nWeekly Totals40.00 $0.00\nMon 12/15\n[R] Regular 20000110-Mai… 8.008.00\nTue 12/16\nWed 12/17\nThu 12/18\nFri 12/19\nSat 12/20\nSun 12/21\nWeekly Totals8.00 $0.00\nView\nSummary\nBy\nPay Period\nPay Code Allocation Tax Profile Hours Dollars\nR Regular [20000110] -Mainstream - 1099 88.00\n Regular\n\n--- PAGE BREAK ---\n\nPay Period Totals88.00\nTerms of Use | Privacy Policy | © 2025 Paycom | All Rights Reserved.",
+    "page_count": 2,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "KOTA, KRISHNA",
+    "client_name": null,
+    "vendor_name": "Paycom",
+    "timesheet_type": "Semi-Monthly",
+    "start_date": "2025-12-01",
+    "end_date": "2025-12-15",
+    "total_hours": 88.0,
+    "timesheet_status": null,
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "20000110-Mai...",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 8.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [
+      "client_name",
+      "vendor_name"
+    ],
+    "conflicts": []
+  }
+}

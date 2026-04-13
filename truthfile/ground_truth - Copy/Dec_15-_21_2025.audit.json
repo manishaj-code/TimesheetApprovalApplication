@@ -1,0 +1,60 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36\nProducer: Skia/PDF m142\nTitle: Ascendion - CONECT\n--- END METADATA ---\n\nAscendion\n110 Allen Road\nBasking Ridge, NJ 07920\nPhone: 973-889-5200\nFax: 973-292-1222\nTIMESHEET FOR WEEKENDING 12/19/2025 [Approved]\nName : Koganti, Varshith Employee ID : 504799\nSat\n12/13\nSun\n12/14\nMon\n12/15\nTue\n12/16\nWed\n12/17\nThu\n12/18\nFri\n12/19\nTotal\nHours/Week\nStandard Hours0 0 8 8 8 8 8 40\nTime Off 0 0 0 0 0 0 0 0\nVarshith Koganti\n(Employee Signature)\n(Supervisor/Manager Signature)\nFor verification purposes only",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Koganti, Varshith",
+    "client_name": "CONECT",
+    "vendor_name": "Ascendion",
+    "timesheet_type": "Weekly",
+    "start_date": "2025-12-13",
+    "end_date": "2025-12-19",
+    "total_hours": 40.0,
+    "timesheet_status": "Approved",
+    "approver_signature": "Supervisor/Manager Signature",
+    "daily_entries": [
+      {
+        "project_name": null,
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 8.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

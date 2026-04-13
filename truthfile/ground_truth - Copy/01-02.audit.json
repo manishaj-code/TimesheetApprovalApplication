@@ -1,0 +1,60 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0\nProducer: Skia/PDF m143\nTitle: IC Elapsed Time Entry\n--- END METADATA ---\n\nTime Report DetailName: Kiran  Dunna Job Order Number:0013222172ID: 3029134741 Company:Natera\nWork Week End Date:01/02/2026 Approval Method:Online\nTime Report Status:Time Report ProcessedApprover Name:George Fainsilber\nNo Time to ReportStatus History\nWeekly Time from Saturday 12/27/2025 to Friday 01/02/2026.Date Day Hours Minutes Hours Worked   \n12/27/2025 Saturday     \n12/28/2025 Sunday     \n12/29/2025 Monday 8  8.00   \n12/30/2025 Tuesday 8  8.00   \n12/31/2025 Wednesday     \n01/01/2026 Thursday     \n01/02/2026 Friday 8  8.00   \nSave as Draft\nSubmit for Approval Submitted Weekly Total:24.00\nGo To: Back to History PageHome Help Roberthalf.comSign Out\n",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Kiran Dunna",
+    "client_name": "Natera",
+    "vendor_name": "Robert Half",
+    "timesheet_type": "Weekly",
+    "start_date": "2025-12-27",
+    "end_date": "2026-01-02",
+    "total_hours": 24.0,
+    "timesheet_status": "Time Report Processed",
+    "approver_signature": "George Fainsilber",
+    "daily_entries": [
+      {
+        "project_name": null,
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 8.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "employee_name": "Nishil Chintala",
+  "client_name": "Empire Island Health Plan",
+  "vendor_name": null,
+  "timesheet_type": null,
+  "start_date": "2025-11-23",
+  "end_date": "2025-11-29",
+  "total_hours": 24.0,
+  "timesheet_status": null,
+  "approver_signature": null,
+  "daily_entries": [
+    {
+      "project_name": "FY24 Bill-AMCS-IEHP-IntegEX-TAM",
+      "billing_type": "Billable",
+      "daily_entries": [
+        {
+          "work_date": "2025-11-23",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-11-24",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-25",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-26",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-27",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-11-28",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-11-29",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [
+    "approver_signature",
+    "timesheet_status"
+  ],
+  "conflicts": []
+}

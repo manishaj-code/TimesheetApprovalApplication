@@ -1,0 +1,60 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36\nProducer: Skia/PDF m131\nTitle: Timesheet\n--- END METADATA ---\n\nNGR Slice\n333 East 38th Street\nSuite 204\nNew York\nNY 10016, United States\nEmployee Name: VKL Testing Client Name: Lalu Tech\nTimesheet Period:Feb 02, 2026 to Feb 08, 2026 Submitted On: Feb 03, 2026, 04\u000050 PM\nProject (s): - Approved By/On: Super Admin / Feb 03, 2026, 04\u000051 PM\nTimesheet Hours\nPeriod: Feb 02, 2026 to Feb 08, 2026\n02 Feb\nMon\n03 Feb\nTue\n04 Feb\nW ed\n05 Feb\nThu\n06 Feb\nFri\n07 Feb\nSat\n08 Feb\nSun\n8.00 8.00 8.00 8.00 8.00 0.00 0.00\nTotal H ours: 40.00\nTotal Period Hours: 40.00",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "VKL Testing",
+    "client_name": "Lalu Tech",
+    "vendor_name": "NGR Slice",
+    "timesheet_type": "Weekly",
+    "start_date": "2026-02-02",
+    "end_date": "2026-02-08",
+    "total_hours": 40.0,
+    "timesheet_status": "Approved",
+    "approver_signature": "Super Admin",
+    "daily_entries": [
+      {
+        "project_name": null,
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2026-02-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-03",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-04",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-05",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-06",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-02-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-02-08",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nAuthor: Das, Gaurab\nCreator: Microsoft Office Word\nProducer: Aspose.Words for .NET 25.8.0\nTitle: Timesheet 316905\n--- END METADATA ---\n\nGPS CWS – Contractor Timesheet\nContractor Name: Thalla Divya Vendor: Millennium Software \nInc.\nWeekending Date: Jan 10, 2026\nTimesheet Status: Vendor Approved Date: Jan 16, 2026\nTime\nHours Type Sun\nJan 04\nMon\nJan 05\nTue\nJan 06\nWed\nJan 07\nThu\nJan 08\nFri\nJan 09\nSat\nJan 10\nAustin (TX)\nTEX07516-00-01-01-\n0150\nRegular Hours 0 8 8 8 8 8 0\nTotal 0 8 8 8 8 8 0\nApprovals\nContractor Approver\nSignature         : Signature         : \nPrinted Name : Printed Name : \nDate                 : Date                 :",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Thalla Divya",
+    "client_name": "GPS CWS",
+    "vendor_name": "Millennium Software Inc.",
+    "timesheet_type": "Weekly",
+    "start_date": "2026-01-04",
+    "end_date": "2026-01-10",
+    "total_hours": 40.0,
+    "timesheet_status": "Vendor Approved",
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "Austin (TX)",
+        "billing_type": "Regular Hours",
+        "daily_entries": [
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-05",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-06",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-07",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-08",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-09",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-10",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

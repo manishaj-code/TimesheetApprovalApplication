@@ -1,0 +1,49 @@
+{
+  "employee_name": "Sai Sunil Papineni",
+  "client_name": "Aon",
+  "vendor_name": "Bullhorn Staffing",
+  "timesheet_type": "Weekly",
+  "start_date": "2025-11-17",
+  "end_date": "2025-11-23",
+  "total_hours": 40.0,
+  "timesheet_status": null,
+  "approver_signature": "Reesor, Anne",
+  "daily_entries": [
+    {
+      "project_name": "Lead Developer-AnneReesor",
+      "billing_type": "Regular",
+      "daily_entries": [
+        {
+          "work_date": "2025-11-17",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-18",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-19",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-20",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-21",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-11-22",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-11-23",
+          "hours_worked": 0.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

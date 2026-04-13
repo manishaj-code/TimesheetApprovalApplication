@@ -1,0 +1,63 @@
+{
+  "sent": {
+    "file_type": "png",
+    "is_image": true,
+    "has_images": true,
+    "raw_text": "",
+    "page_count": 1,
+    "quality_flags": [
+      "blurry_or_low_detail",
+      "possibly_cropped_or_cutoff"
+    ]
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "Omprakash Turipati",
+    "client_name": "GENERAL DYNAMICS",
+    "vendor_name": "GENESYS CONSULTING SERVICES INC",
+    "timesheet_type": null,
+    "start_date": "2015-12-20",
+    "end_date": "2015-12-26",
+    "total_hours": 32.0,
+    "timesheet_status": "PROCESSED",
+    "approver_signature": null,
+    "daily_entries": [
+      {
+        "project_name": "9177: 525542-5556; CY14-04-J-295532; U; 5035 -Application Designer; 5035 CY14 Application Designer;",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2015-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2015-12-21",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2015-12-22",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2015-12-23",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2015-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2015-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2015-12-26",
+            "hours_worked": 8.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

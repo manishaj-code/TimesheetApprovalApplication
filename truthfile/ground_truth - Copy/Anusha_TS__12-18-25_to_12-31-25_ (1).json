@@ -1,0 +1,77 @@
+{
+  "employee_name": "Anusha Lingla",
+  "client_name": null,
+  "vendor_name": null,
+  "timesheet_type": null,
+  "start_date": "2025-12-18",
+  "end_date": "2025-12-31",
+  "total_hours": 80.0,
+  "timesheet_status": "Processed",
+  "approver_signature": "James W Raskopf",
+  "daily_entries": [
+    {
+      "project_name": null,
+      "billing_type": null,
+      "daily_entries": [
+        {
+          "work_date": "2025-12-18",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-19",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-20",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-21",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-22",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-23",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-24",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-25",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-26",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-27",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-28",
+          "hours_worked": 0.0
+        },
+        {
+          "work_date": "2025-12-29",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-30",
+          "hours_worked": 8.0
+        },
+        {
+          "work_date": "2025-12-31",
+          "hours_worked": 8.0
+        }
+      ]
+    }
+  ],
+  "required_fields_missing": [],
+  "conflicts": []
+}

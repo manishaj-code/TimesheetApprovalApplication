@@ -1,0 +1,740 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Telerik RadGrid - http://www.telerik.com/\nProducer: Telerik.Web.UI, Version=2023.2.714.45, Culture=neutral, PublicKeyToken=121fae78165ba3d4, 2023.2.714.45\n--- END METADATA ---\n\nWeek End Date Contract ID Resource Project Project Cost Center Project Manager Invoice Date Total Hours Status\n01/03/2026 730885 machavaram, pratap IT - Agency Services -\nDHHS - Senior Systems\nEngineer - IT Consulting\n260000000385-1 Chidura, Satish 01/06/2026 24.0000 Invoiced\n12/27/2025 730885 machavaram, pratap IT - Agency Services -\nDHHS - Senior Systems\nEngineer - IT Consulting\n260000000385-1 Chidura, Satish 01/06/2026 24.0000 Invoiced\n12/20/2025 730885 machavaram, pratap IT - Agency Services -\nDHHS - Senior Systems\nEngineer - IT Consulting\n260000000385-1 Chidura, Satish 12/23/2025 40.0000 Invoiced\n12/13/2025 730885 machavaram, pratap IT - Agency Services -\nDHHS - Senior Systems\nEngineer - IT Consulting\n260000000385-1 Chidura, Satish 12/23/2025 40.0000 Invoiced\n12/06/2025 730885 machavaram, pratap IT - Agency Services -\nDHHS - Senior Systems\nEngineer - IT Consulting\n260000000385-1 Chidura, Satish 12/09/2025 40.0000 Paid",
+    "page_count": 1,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "machavaram, pratap",
+    "client_name": "DHHS",
+    "vendor_name": null,
+    "timesheet_type": "Weekly",
+    "start_date": "2025-12-01",
+    "end_date": "2026-01-03",
+    "total_hours": 168.0,
+    "timesheet_status": "Invoiced",
+    "approver_signature": "Chidura, Satish",
+    "daily_entries": [
+      {
+        "project_name": "IT - Agency Services - DHHS - Senior Systems Engineer - IT Consulting",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "IT - Agency Services - DHHS - Senior Systems Engineer - IT Consulting",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "IT - Agency Services - DHHS - Senior Systems Engineer - IT Consulting",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "IT - Agency Services - DHHS - Senior Systems Engineer - IT Consulting",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          }
+        ]
+      },
+      {
+        "project_name": "IT - Agency Services - DHHS - Senior Systems Engineer - IT Consulting",
+        "billing_type": null,
+        "daily_entries": [
+          {
+            "work_date": "2025-12-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-04",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-05",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-06",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-07",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-08",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-09",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-10",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-11",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-12",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-13",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-14",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-15",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-16",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-17",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-18",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-19",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-20",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-21",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-22",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-23",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-24",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-25",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-26",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-27",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-04",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}

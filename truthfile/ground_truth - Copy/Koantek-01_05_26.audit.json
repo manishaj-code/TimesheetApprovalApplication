@@ -1,0 +1,60 @@
+{
+  "sent": {
+    "file_type": "pdf",
+    "is_image": false,
+    "has_images": false,
+    "raw_text": "--- PDF METADATA ---\nCreator: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36\nProducer: Skia/PDF m142\nTitle: Koantek\n--- END METADATA ---\n\nTimesheet Name*\nTimesheet (12/28/2025 - 01/03/2026)\nDescription\n-\nProject Name\nEnhabit Home HealthEnhabit - USA SI.\nSubmitted HoursApproved Hours\nBillable Time Logs32:00 32:00\nTotal Hours 32:00 32:00\nDec 29Mon\nJob Name Work Item Hour(s)\nAllocated hours Billed Billable 08:00 \nDec 30Tue\nAllocated hours Billed Billable 08:00 \nDec 31Wed\nAllocated hours Billed Billable 08:00 \nJan 1Thu\nAllocated hours Billed Billable 00:00 \nKISCUS0033 - Sai Nigidala12/28/2025 - 01/03/2026\n1/5/26, 9:04 AM Koantek\nabout:blank 1/2\n\n--- PAGE BREAK ---\n\nNew Year's Day Holiday\nJan 2Fri\nAllocated hours Billed Billable 08:00 \nTotal Payable Hours 32:00Approval Status: Approved\nPhanisankar Vurakaranam Approved01/05/2026 12:26 PM\nTheresa ShiraApproved01/05/2026 01:13 PM\n1/5/26, 9:04 AM Koantek\nabout:blank 2/2",
+    "page_count": 2,
+    "quality_flags": []
+  },
+  "schema_enforcement": "with_structured_output → Pydantic instance ✅",
+  "validated_response": {
+    "employee_name": "KISCUS0033 - Sai Nigidala",
+    "client_name": "Enhabit Home Health",
+    "vendor_name": "Koantek",
+    "timesheet_type": null,
+    "start_date": "2025-12-28",
+    "end_date": "2026-01-03",
+    "total_hours": 32.0,
+    "timesheet_status": "Approved",
+    "approver_signature": "Theresa Shira",
+    "daily_entries": [
+      {
+        "project_name": "Enhabit - USA SI.",
+        "billing_type": "Billable",
+        "daily_entries": [
+          {
+            "work_date": "2025-12-28",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2025-12-29",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-30",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2025-12-31",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-01",
+            "hours_worked": 0.0
+          },
+          {
+            "work_date": "2026-01-02",
+            "hours_worked": 8.0
+          },
+          {
+            "work_date": "2026-01-03",
+            "hours_worked": 0.0
+          }
+        ]
+      }
+    ],
+    "required_fields_missing": [],
+    "conflicts": []
+  }
+}
